@@ -1,0 +1,16 @@
+scenarios:
+  - name: LTE_Registration
+    expected_flow:
+      - RRC_CONNECTION_REQUEST
+      - RRC_CONNECTION_SETUP
+      - RRC_CONNECTION_COMPLETE
+      - ATTACH_REQUEST
+      - ATTACH_ACCEPT
+
+  - name: NR_Registration
+    expected_flow:
+      - RRC_SETUP_REQUEST
+      - RRC_SETUP
+      - RRC_SETUP_COMPLETE
+      - REGISTRATION_REQUEST
+      - REGISTRATION_ACCEPT
